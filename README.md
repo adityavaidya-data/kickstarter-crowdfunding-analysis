@@ -2,7 +2,7 @@
 
 **Only 38% of Kickstarter campaigns get funded.** This project uses 365,892 real campaigns (April 2009 to January 2019) to show which ones do, and why most don't get close.
 
-### [Interactive story](https://adityavaidya-data.github.io/kickstarter-crowdfunding-analysis/) · [Live Tableau dashboard](https://public.tableau.com/views/Kickstarter_dashboard_v6/Kickstarterdashboard) · [Report (PDF)](report/Kickstarter_Crowdfunding_Report.pdf)
+### [Interactive story](https://adityavaidya-data.github.io/kickstarter-crowdfunding-analysis/) · [Live Tableau dashboard](https://public.tableau.com/views/KickstarterDashboard_17986557423090/Kickstarterdashboard) · [Report (PDF)](report/Kickstarter_Crowdfunding_Report.pdf)
 
 [![365,892 campaigns, one point of light each](images/01_overview.jpg)](https://adityavaidya-data.github.io/kickstarter-crowdfunding-analysis/)
 
@@ -25,9 +25,9 @@
 
 ## Dashboards
 
-**Tableau** ([open it live](https://public.tableau.com/views/Kickstarter_dashboard_v6/Kickstarterdashboard)): click any bar to filter everything else.
+**Tableau** ([open it live](https://public.tableau.com/views/KickstarterDashboard_17986557423090/Kickstarterdashboard)): click any bar to filter everything else.
 
-[![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/Kickstarter_dashboard_v6/Kickstarterdashboard)
+[![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/KickstarterDashboard_17986557423090/Kickstarterdashboard)
 
 **Power BI**, page 1: overview
 
