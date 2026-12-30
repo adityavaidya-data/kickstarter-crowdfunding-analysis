@@ -1,3 +1,4 @@
+-- Author: Aditya Vaidya
 /* =====================================================================
    KICKSTARTER CROWDFUNDING ANALYSIS  |  Step 2: the questions
    Run 01_setup.sql first.
