@@ -1,0 +1,76 @@
+-- Measures used in the Power BI report
+
+Total Projects =
+COUNT(Project[id])
+
+Max Amount Raised =
+MAX(Project[usd_pledged])
+
+Number of Backers =
+SUM(Project[backers_count])
+
+Failed Projects =
+CALCULATE(
+    COUNT(Project[id]),
+    Project[state] = "failed"
+)
+
+Successful Projects =
+CALCULATE(
+    COUNT(Project[id]),
+    Project[state] = "successful"
+)
+
+Total Amount Raised =
+SUM(Project[usd_pledged])
+
+Average No of Days =
+AVERAGE(Project[No_of_Days_for_completion])
+
+Total Goal Amount =
+SUMX(
+    Project,
+    Project[goal] * Project[static_usd_rate]
+)
+
+Total Locations =
+DISTINCTCOUNT(Project[location_id])
+
+Total Categories =
+DISTINCTCOUNT(Project[category_id])
+
+Project % =
+DIVIDE(
+    COUNT(Project[id]),
+    CALCULATE(COUNT(Project[id]), ALL(Project[state]))
+)
+
+Success Rate =
+DIVIDE(
+    CALCULATE(COUNT(Project[id]), Project[state] = "successful"),
+    COUNT(Project[id])
+)
+
+Category % =
+DIVIDE(
+    COUNT(Project[id]),
+    CALCULATE(COUNT(Project[id]), ALL(Category))
+)
+
+Year % =
+DIVIDE(
+    COUNT(Project[id]),
+    CALCULATE(COUNT(Project[id]), ALL('Calender'[Year]))
+)
+
+Total Pledged =
+SUM(Project[usd_pledged])
+
+Total Backers =
+SUM(Project[backers_count])
+
+Avg Duration =
+AVERAGE(Project[No_of_Days_for_completion])
+
+Funding % =
+DIVIDE([Total Pledged], [Total Goal Amount])
