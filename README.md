@@ -29,11 +29,13 @@
 
 [![Tableau dashboard](images/dashboard_tableau.png)](https://public.tableau.com/views/KickstarterDashboard_17986557423090/Kickstarterdashboard)
 
-**Power BI**, page 1: overview
+**Power BI** ([download the `.pbix` file, 117 MB](https://drive.google.com/file/d/1nRhH5lhcrinFIRJhq-0oTIhJ99jc_h1u/view))
+
+Page 1: overview
 
 ![Power BI overview page](images/dashboard_powerbi_overview.png)
 
-**Power BI**, page 2: what funded campaigns have in common
+Page 2: what funded campaigns have in common
 
 ![Power BI page on what wins](images/dashboard_powerbi_what_wins.png)
 
@@ -51,7 +53,7 @@ These are patterns, not proof of cause.
 |---|---|
 | [`sql/`](sql) | `01_setup.sql` builds the tables and one clean view. `02_analysis.sql` answers 14 questions with CTEs and window functions |
 | [`docs/`](docs) | The interactive story, plain HTML and JavaScript with WebGL, no build step |
-| [`powerbi/`](powerbi) | DAX measures used in the report. The `.pbix` file is over GitHub's size limit, so the pages are shown above |
+| [`powerbi/`](powerbi) | DAX measures used in the report. The `.pbix` file is over GitHub's size limit, so [download it from Google Drive](https://drive.google.com/file/d/1nRhH5lhcrinFIRJhq-0oTIhJ99jc_h1u/view) |
 | [`report/`](report) | Written report with every query and result |
 
 ## How things are counted
